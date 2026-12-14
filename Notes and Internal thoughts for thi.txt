@@ -1,0 +1,25 @@
+Notes and Internal thoughts for this section
+
+
+Opening up my Designer. I need to go into the Project Browser and open up Perspective so we can see the full Perspective page configuration.
+
+We're going to create a new view and title it PumpPractice. Next we're going to do Coordinate for the type, so I can place things wherever. Then for the page URL we're going to do /pump, so it's easy. Then we just create it.
+
+Now we have our /pump, and it's included in the image below.
+
+perspective_pump_config.png
+
+
+
+
+Next, we want to add our slider component. We're going to find the Slider in the Perspective Components and drag it onto the canvas. Then we need a Label so we can view the updated value, so we'll find that in the Perspective Components too and drag it under the slider.
+
+Now we're going to go into the Perspective Property Editor and bind the label's text property to the slider's value, using a property binding.
+
+Below you can see a video of the label updating as I change the position of the slider.
+
+
+
+
+
+Next, I need to open the session in two different windows so I can verify that they don't sync. Then I'll fix it with a tag so they do sync, so two different people, like a supervisor and an operator, see the same thing on the screen.
