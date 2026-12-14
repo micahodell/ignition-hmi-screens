@@ -30,7 +30,7 @@ Next, we want to add our slider component. We're going to find the Slider in the
 
 Now we're going to go into the Perspective Property Editor and bind the label's text property to the slider's value, using a property binding.
 
-![Label text binding](bind_label.png)
+![Label text binding](setting_slider_value.png)
 
 The label updating as I move the slider:
 
