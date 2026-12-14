@@ -10,14 +10,32 @@ My log of learning Ignition Perspective, starting December 2026. Everything runs
 
 ### December 2026
 
-- PumpPractice (in progress) – a slider bound to a label, to practice how HMI screens show live tag values
+- Live Value Slider (PumpPractice) – move a slider and a label updates, synced across sessions through a tag
 
 ## Log
 
 ### Dec 13, 2026
 
-What I'm doing:
+#### Notes and internal thoughts for this section
 
-- Started my first practice view, PumpPractice. A slider drives a label through a property binding, so the label updates when I move the slider
-- The point is to simulate how real HMI screens show tag values. The slider stands in for a live tag for now
-- Next I want to change how it behaves to get more practice with bindings
+Opening up my Designer. I need to go into the Project Browser and open up Perspective so we can see the full Perspective page configuration.
+
+We're going to create a new view and title it PumpPractice. Next we're going to do Coordinate for the type, so I can place things wherever. Then for the page URL we're going to do /pump, so it's easy. Then we just create it.
+
+Now we have our /pump, and it's included in the image below.
+
+(drag perspective_pump_config.png here)
+
+Next, we want to add our slider component. We're going to find the Slider in the Perspective Components and drag it onto the canvas. Then we need a Label so we can view the updated value, so we'll find that in the Perspective Components too and drag it under the slider.
+
+Now we're going to go into the Perspective Property Editor and bind the label's text property to the slider's value, using a property binding.
+
+Below you can see a video of the label updating as I change the position of the slider.
+
+(drag label video here)
+
+Next, I need to open the session in two different windows so I can verify that they don't sync. Then I'll fix it with a tag so they do sync, so two different people, like a supervisor and an operator, see the same thing on the screen.
+
+To fix it, I made a memory tag called Pump_Speed and bound the slider's value to it with a bidirectional binding. Now when I move the slider in one window, the other one follows.
+
+(drag two-window sync video here)
