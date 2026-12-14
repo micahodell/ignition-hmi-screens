@@ -1,4 +1,4 @@
-# ignition-hmi-screens
+# Ignition HMI Screens
 
 Practice HMI screens built in Ignition Perspective.
 
