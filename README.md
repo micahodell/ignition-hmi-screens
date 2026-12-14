@@ -24,7 +24,7 @@ We're going to create a new view and title it PumpPractice. Next we're going to 
 
 Now we have our /pump, and it's included in the image below.
 
-per_config_pump.png
+!(per_config_pump.png)
 
 Next, we want to add our slider component. We're going to find the Slider in the Perspective Components and drag it onto the canvas. Then we need a Label so we can view the updated value, so we'll find that in the Perspective Components too and drag it under the slider.
 
