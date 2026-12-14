@@ -36,10 +36,9 @@ Now we're going to go into the Perspective Property Editor and bind the label's 
 
 Below you can see a video of the label updating as I change the position of the slider.
 
-(drag label video here)
+https://github.com/user-attachments/assets/3f6793b7-a715-4da2-99a4-c91691e17e5d
 
 Next, I need to open the session in two different windows so I can verify that they don't sync. Then I'll fix it with a tag so they do sync, so two different people, like a supervisor and an operator, see the same thing on the screen.
 
 To fix it, I made a memory tag called Pump_Speed and bound the slider's value to it with a bidirectional binding. Now when I move the slider in one window, the other one follows.
-
-(drag two-window sync video here)
+https://github.com/user-attachments/assets/b989582b-3adc-43aa-9adf-2e43606414b2
